@@ -1,0 +1,7 @@
+# Alternative to scheduler.py: run the batch job with cron (Linux / macOS).
+# Open the crontab editor with `crontab -e` and add the line below.
+# Replace /path/to/pw7-batch-prediction with the real path to the project
+# and /path/to/python with the python from your venv (`which python`).
+
+# every 5 minutes
+*/5 * * * * cd /path/to/pw7-batch-prediction && /path/to/python batch_predict.py >> logs/cron.log 2>&1
